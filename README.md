@@ -4,7 +4,7 @@
 
 Un jeu de défense sur une maquette de champ de bataille. Tenez la ligne, vague après vague.
 
-## [Télécharger pour Windows (1,7 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai-7.4.4.zip)
+## [Télécharger pour Windows (1,7 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
 
 ### Installer et jouer
 
@@ -22,12 +22,17 @@ Le jeu n'a été mesuré que sur une RTX 4080. Sur les autres cartes, on ne sait
 
 **Si l'image est lente :** Réglages (le poste de radio sur le bureau, ou Échap en bataille), page Image, puis **Détecter**. Sinon, choisir **Équilibré** ou **Performance**. F3 affiche les images par seconde.
 
+### Le fichier de mesures
+
+Au premier lancement, le jeu demande s'il peut noter des mesures. Si vous acceptez, il pose en se fermant un fichier sur votre bureau, **Steel Defenders - mesures de l'essai.txt**. C'est un simple texte, que vous pouvez lire avant de l'envoyer.
+
+Il contient votre matériel (carte graphique, processeur, mémoire, écran), les réglages, la fluidité, les temps de chargement, les erreurs du jeu et le déroulé des parties. Il ne contient ni votre nom, ni celui tapé dans le jeu, ni l'adresse de vos dossiers. Rien ne part par internet : c'est vous qui l'envoyez, si vous voulez.
+
 ### Après l'essai
 
-Dites-nous, à la personne qui vous a donné le lien :
+Envoyez à la personne qui vous a donné le lien :
 
-- votre carte graphique, et les images par seconde en pleine bataille ;
-- jusqu'où vous êtes allé ;
+- le fichier de mesures ;
 - le premier moment où vous n'avez pas su quoi faire ;
 - ce qui était trop facile, trop dur ou trop long ;
 - ce qui vous a plu, et ce qui était cassé.
