@@ -37,6 +37,8 @@ Envoyez à la personne qui vous a donné le lien :
 - ce qui était trop facile, trop dur ou trop long ;
 - ce qui vous a plu, et ce qui était cassé.
 
+Si vous avez deux minutes, lancez aussi « Tester ce PC » (« Réglages », page « Image ») : le résultat va dans le fichier de mesures. Ses conseils sont encore en rodage, choisissez « Revenir à mon réglage » à la fin.
+
 Le jeu montre des combats, du sang et des blessés.
 
 Les crédits et les licences sont dans le dossier `credits` du jeu.
