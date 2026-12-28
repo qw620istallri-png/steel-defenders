@@ -35,6 +35,7 @@ Envoyez à la personne qui vous a donné le lien :
 - le fichier de mesures ;
 - le premier moment où vous n'avez pas su quoi faire ;
 - ce qui était trop facile, trop dur ou trop long ;
+- les sons qui ne vous plaisent pas, ils sont nouveaux ;
 - ce qui vous a plu, et ce qui était cassé.
 
 Si vous avez deux minutes, lancez aussi « Tester ce PC » (« Réglages », page « Image ») : le résultat va dans le fichier de mesures.
