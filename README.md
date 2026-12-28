@@ -4,7 +4,7 @@
 
 Un jeu de défense sur une maquette de champ de bataille. Tenez la ligne, vague après vague.
 
-## [Télécharger pour Windows (1,7 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
+## [Télécharger pour Windows (1,8 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
 
 ### Installer et jouer
 
