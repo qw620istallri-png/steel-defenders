@@ -4,7 +4,7 @@
 
 Un jeu de défense sur une maquette de champ de bataille. Tenez la ligne, vague après vague.
 
-## [Télécharger pour Windows (1,8 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
+## [Télécharger pour Windows (2 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
 
 ### Installer et jouer
 
@@ -37,7 +37,7 @@ Envoyez à la personne qui vous a donné le lien :
 - ce qui était trop facile, trop dur ou trop long ;
 - ce qui vous a plu, et ce qui était cassé.
 
-Si vous avez deux minutes, lancez aussi « Tester ce PC » (« Réglages », page « Image ») : le résultat va dans le fichier de mesures. Ses conseils sont encore en rodage, choisissez « Revenir à mon réglage » à la fin.
+Si vous avez deux minutes, lancez aussi « Tester ce PC » (« Réglages », page « Image ») : le résultat va dans le fichier de mesures.
 
 Le jeu montre des combats, du sang et des blessés.
 
