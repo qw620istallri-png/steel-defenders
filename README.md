@@ -4,7 +4,7 @@
 
 Un jeu de défense sur une maquette de champ de bataille. Tenez la ligne, vague après vague.
 
-## [Télécharger pour Windows (1,8 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
+## [Télécharger pour Windows (1,9 Go)](https://github.com/qw620istallri-png/steel-defenders/releases/latest/download/Steel-Defenders-essai.zip)
 
 ### Installer et jouer
 
@@ -32,6 +32,7 @@ Il contient votre matériel (carte graphique, processeur, mémoire, écran), les
 
 Envoyez à la personne qui vous a donné le lien :
 
+- le dossier « Notes », à côté de WWD.exe : pendant le jeu, la touche N fige l'image, vous montrez ce qui cloche et vous écrivez une note ;
 - le fichier de mesures ;
 - le premier moment où vous n'avez pas su quoi faire ;
 - ce qui était trop facile, trop dur ou trop long ;
